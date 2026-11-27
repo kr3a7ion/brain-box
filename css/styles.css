@@ -6,6 +6,8 @@
     --accent: #c7f53f;
     --text: #ffffff;
     --muted: #8b90a0;
+    --correct: #3ddc84;
+    --wrong: #ff5d5d;
 }
 
 /* ===== RESET ===== */
@@ -88,9 +90,57 @@ body {
     border-color: var(--accent);
 }
 
+/* ========= ANSWER COLOURS - added by JavaScript ==============*/
+.option.correct {
+    border-color: var(--correct);
+    background: rgba(61, 220, 132, 0.15);
+}
+
+.option.wrong {
+    border-color: var(--wrong);
+    background: rgba(255, 93, 93, 0.15);
+}
+
 /* ===== FEEDBACK ===== */
 .feedback {
     min-height: 1.5rem;
     font-weight: 600;
     color: var(--accent);
+}
+
+/* ===== BUTTONS ===== */
+.next {
+    background: var(--accent);
+    color: var(--bg);
+    border: none;
+    border-radius: 99px;
+    padding: 0.85rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+/* ===== RESULTS SCREEN ===== */
+.results {
+    text-align: center;
+}
+
+.results-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+}
+
+.results-score {
+    font-size: 4rem;
+    line-height: 1.1;
+    color: var(--accent);
+    margin: 0.5rem 0 1rem;
+}
+
+.results-message {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
 }
